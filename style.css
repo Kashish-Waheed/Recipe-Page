@@ -1,0 +1,227 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(255, 241, 228);
+
+}
+.main{
+    width: 100%;
+    height: 100%;
+    padding: 90px 0;
+    display: flex;
+    justify-content: center;
+}
+.inner-main{
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 38%;
+    height: auto;
+}
+.img{
+    width: 100%;
+    height: auto;
+}
+.img img{
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+.tittle{
+    width: 100%;
+    height: auto;
+
+}
+.tittle h1{
+    font-size: 2.5vw;
+    margin-bottom: 10px;
+}
+.tittle p{
+    font-size: 0.8vw;
+    font-family: 'inter',sans-serif;
+    margin-bottom: 30px;
+    line-height: 15px;
+}
+.time{
+    background-color: rgba(253, 242, 255, 0.826);
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+.time h4{
+    color: rgb(147, 14, 4);
+    font-family: 'inter',sans-serif;
+    font-size: 1vw;
+    margin-bottom: 10px;
+}
+.time ul{
+    padding: 0 15px;
+}
+.time ul li{
+    font-family: 'inter',sans-serif;
+    font-size: 1vw;
+    margin-bottom: 10px;
+    padding: 0 20px;
+}
+.ingredients{
+    border-bottom: 1px solid rgb(222, 221, 221);
+    margin-bottom: 20px;
+
+}
+.ingredients h3{
+    color: brown;
+    margin-bottom: 20px;
+    font-size: 1.8vw;
+}
+.ingredients ul{
+    padding: 0 15px;
+}
+.ingredients ul li{
+    padding: 0 15px;
+    font-size: 1vw;
+    font-family: 'inter',sans-serif;
+    margin-bottom: 15px;   
+}
+.instructions{
+    border-bottom: 1px solid  rgb(222, 221, 221);
+    margin-bottom: 15px;
+}
+.instructions h3{
+     color: brown;
+    margin-bottom: 20px;
+    font-size: 1.8vw;
+
+}
+.instructions ol{
+    padding: 0 18px;
+}
+.instructions ol li b{
+    font-size: 1vw;
+    font-family: 'inter',sans-serif;
+
+}
+.instructions ol li{
+    font-size: 1vw;
+    font-family: 'inter',sans-serif;
+    margin-bottom: 15px;
+    padding: 0 15px;
+}
+.nutritions h3{
+    color: brown;
+    margin-bottom: 10px;
+    font-size: 1.8vw; 
+}
+.nutritions p{
+    font-size: 1vw;
+    font-family: 'inter',sans-serif;
+    margin-bottom: 15px;
+}
+
+.num{
+    display: flex;
+    gap: 90px;
+    padding:  0 20px;
+     margin-bottom: 10px;
+}
+.iner ul li{
+    /* font-size: 1vw; */
+    text-transform: capitalize;
+    /* border-bottom: 1px solid lightgrey; */
+    list-style: none;
+    margin-bottom: 10px;
+     font-family: 'inter',sans-serif;
+}
+.inner ul li{
+    color: brown;
+    list-style: none;
+    margin-bottom: 10px;
+    font-weight: 600;
+    font-family: 'inter',sans-serif;
+}
+
+
+
+
+
+@media(max-width:768px){
+   .main{
+    padding: unset;
+   }
+   .inner-main{
+    width: 100%;
+    height: auto;
+    border-radius: unset;
+    padding: unset;
+   }
+    .img img{
+        border-radius: unset;
+    }
+    .tittle{
+        padding: 10px 45px;
+    }
+    .tittle h1{
+        font-size: 9vw;
+    
+    }
+    .tittle p{
+        font-size: 4vw;
+        line-height: unset;
+    }
+    .time{
+        width: auto;
+        padding: 20px;
+        margin: 0 45px;
+        
+    }
+    .time h4{
+        font-size: 3.5vw;
+
+    }
+    .time ul li{
+        font-size: 3vw;
+    }
+    .ingredients {
+        padding: 15px 45px;
+    }
+    .ingredients h3{
+        font-size: 5vw;
+    }
+    .ingredients ul li{
+        font-size: 3vw;
+    }
+    .instructions{
+        padding: 15px 45px;
+    }
+    .instructions h3{
+        font-size: 5vw;
+    }
+    .instructions ol li b{
+font-size: 3.5vw;
+    }
+    .instructions ol li{
+        font-size: 3vw;
+    }
+    .nutritions{
+        padding: 15px 45px;
+    }
+    .nutritions h3{
+        font-size: 5vw;
+    }
+    .nutritions p{
+        font-size: 4vw;
+    }
+    .num{
+        padding: 0 50px;
+    }
+    .iner {
+        margin-bottom: 20px;
+    }
+    .inner{
+        margin-bottom: 20px;
+    }
+}
+
